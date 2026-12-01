@@ -70,7 +70,7 @@ The following results are saved in the `output` folder:
 
 ## Usage & Attribution
 
-If you use this tool in a scientific project, please cite: [publication placeholder]
+If you use this tool in a scientific project, please cite [publication placeholder]
 
 For questions and feedback, feel free to reach out.
 
